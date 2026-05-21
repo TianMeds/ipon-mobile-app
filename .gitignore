@@ -31,6 +31,7 @@ yarn-error.*
 *.pem
 
 # local env files
+.env              # ← add plain .env (yours only had .env*.local)
 .env*.local
 
 # typescript
@@ -41,3 +42,36 @@ app-example
 # generated native folders
 /ios
 /android
+
+# ─── NEW: based on your package.json ───────────────
+
+# NativeWind / Tailwind
+.tailwind-cache/
+
+# React Native Reanimated
+.reanimated/
+
+# React Native build artifacts
+android/build/
+ios/build/
+*.xcworkspace/
+*.xcodeproj/
+
+# Expo Router generated types
+.expo-router/
+
+# Logs
+logs/
+*.log
+
+# Jest / Testing
+coverage/
+.jest-cache/
+
+# VSCode (optional — remove if your team uses it)
+.vscode/
+*.code-workspace
+
+# Windows
+Thumbs.db
+desktop.ini
